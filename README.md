@@ -1,4 +1,4 @@
-# desafio-criativo-dio-quem-nao-vende-ajuda-a-vender
+# desafio-criativo-dio
 
 # 🧠 Desafio Criativo DIO
 ## Quem Não Vende, Ajuda a Vender! O Poder da Argumentação
